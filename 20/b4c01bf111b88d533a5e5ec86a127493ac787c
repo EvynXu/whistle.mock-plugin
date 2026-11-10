@@ -1,0 +1,27 @@
+whistle.mock-plugin/VERSION.md
+  s_731c07687bb32e::t_113cc2a9798676 3-8
+whistle.mock-plugin/app/public/js/574.index.js
+  s_731c07687bb32e::t_0261d3423749b9 2
+whistle.mock-plugin/app/public/js/682.index.js
+  s_731c07687bb32e::t_610fc862ec63bc 2
+whistle.mock-plugin/package-lock.json
+  s_731c07687bb32e::t_52fb99e4d68b5f 3,9
+whistle.mock-plugin/package.json
+  s_731c07687bb32e::t_accb23928ebee7 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "20b4c01bf111b88d533a5e5ec86a127493ac787c",
+  "prompts": {},
+  "sessions": {
+    "s_731c07687bb32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11a39-933d-7e33-a6dc-1a8c2355d8ca",
+        "model": "unknown"
+      },
+      "human_author": "xw22895 <xw22895@ly.com>"
+    }
+  }
+}
