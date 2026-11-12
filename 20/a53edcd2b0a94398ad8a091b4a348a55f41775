@@ -1,0 +1,21 @@
+.cursor/rules/project.mdc
+  s_731c07687bb32e::t_1d310e6d9c2c77 24-28
+AGENTS.md
+  s_731c07687bb32e::t_b50806d94fe35a 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "20a53edcd2b0a94398ad8a091b4a348a55f41775",
+  "prompts": {},
+  "sessions": {
+    "s_731c07687bb32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11a39-933d-7e33-a6dc-1a8c2355d8ca",
+        "model": "unknown"
+      },
+      "human_author": "xw22895 <xw22895@ly.com>"
+    }
+  }
+}
