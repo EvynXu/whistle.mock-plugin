@@ -1,0 +1,65 @@
+whistle.mock-plugin/app/public/js/435.index.js
+  s_3bbffe9c5f372c::t_0b87e726735e13 1-2
+whistle.mock-plugin/app/public/js/580.index.js
+  s_3bbffe9c5f372c::t_5c74393ab43f3c 2
+whistle.mock-plugin/app/public/js/630.index.js
+  s_3bbffe9c5f372c::t_4fe9915f09dcb9 1-2
+whistle.mock-plugin/app/public/js/index.js
+  s_3bbffe9c5f372c::t_06d887681064ae 2
+whistle.mock-plugin/ui/src/components/CapturedRequestDetails.js
+  s_3bbffe9c5f372c::t_9db0cf8e58dc5b 52
+whistle.mock-plugin/ui/src/pages/InterfaceWorkbench.js
+  s_3bbffe9c5f372c::t_41057fbce72a59 95,265,642
+whistle.mock-plugin/ui/src/pages/Network.js
+  s_3bbffe9c5f372c::t_f0abfab15821a1 10,107-125,193,211,214-218,248
+whistle.mock-plugin/ui/src/styles/network.css
+  s_3bbffe9c5f372c::t_57767d571dad05 13-22,39
+whistle.mock-plugin/ui/src/utils/network/model.js
+  s_3bbffe9c5f372c::t_ded7cf93ef2412 5-18,30,85
+whistle.mock-plugin/VERSION.md
+  s_731c07687bb32e::t_c810d2fc7fe783 3-8
+whistle.mock-plugin/app/cgi-bin/interfaces.js
+  s_731c07687bb32e::t_2d387339c7eb5b 31-39,523
+whistle.mock-plugin/app/public/js/574.index.js
+  s_731c07687bb32e::t_6fdb617be1e3a8 2
+whistle.mock-plugin/app/public/js/682.index.js
+  s_731c07687bb32e::t_8f71c63551cd9f 2
+whistle.mock-plugin/lib/ruleManager.js
+  s_731c07687bb32e::t_265a8e0733b452 10-14,451,460,1140
+whistle.mock-plugin/package-lock.json
+  s_731c07687bb32e::t_00ece0b8ba8bb0 3,9
+whistle.mock-plugin/package.json
+  s_731c07687bb32e::t_0421f93d060b6f 3
+whistle.mock-plugin/test/network-model.test.js
+  s_731c07687bb32e::t_14bea3e779666f 3,16-40
+whistle.mock-plugin/test/ui3-api.test.js
+  s_731c07687bb32e::t_4dcab11fafb226 11-18
+whistle.mock-plugin/ui/src/components/workbench/ResponseEditor.js
+  s_731c07687bb32e::t_a342cfb431eacb 1-4,10,22,24-29,41,66-67,69-92,95-174,176-177,205-231,234-249,251,253-266,268
+whistle.mock-plugin/ui/src/styles/workbench.css
+  s_731c07687bb32e::t_5c296e2762bd65 91-106,108-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "dba2305947d782683f2bc74aef21d9e49b3ce89f",
+  "prompts": {},
+  "sessions": {
+    "s_3bbffe9c5f372c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e01dbcf-faeb-4dc8-84d0-e92b87ca293c",
+        "model": "unknown"
+      },
+      "human_author": "xw22895 <xw22895@ly.com>"
+    },
+    "s_731c07687bb32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11a39-933d-7e33-a6dc-1a8c2355d8ca",
+        "model": "unknown"
+      },
+      "human_author": "xw22895 <xw22895@ly.com>"
+    }
+  }
+}
