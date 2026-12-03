@@ -8,8 +8,14 @@
 .mm-group-label { margin-top:26px; }
 .mm-module-button,.mm-group-button { width:100%; display:flex; justify-content:space-between; align-items:center; gap:8px; text-align:left; border:0; border-radius:7px; background:transparent; color:var(--mm-text); cursor:pointer; padding:10px; margin-bottom:4px; font:inherit; }
 .mm-module-button small { display:block; font-size:11px; color:var(--mm-muted); margin-top:3px; }
-.mm-module-button.is-active,.mm-group-button.is-active { background:var(--mm-subtle); color:var(--mm-primary); }
 .mm-module-button:hover,.mm-group-button:hover { background:var(--mm-subtle); }
+.mm-module-button.is-active,.mm-group-button.is-active {
+  background:var(--mm-primary);
+  color:var(--mm-bg);
+  font-weight:600;
+  box-shadow:inset 4px 0 currentColor;
+}
+.mm-module-button.is-active small,.mm-module-button.is-active .mm-count { color:inherit; }
 .mm-module-button>span:first-child { min-width:0; overflow-wrap:anywhere; }
 .mm-count { font-size:11px; color:var(--mm-muted); }
 .mm-separator { background:var(--mm-border); cursor:col-resize; touch-action:none; }
