@@ -1,0 +1,21 @@
+whistle.mock-plugin/app/public/js/682.index.js
+  s_731c07687bb32e::t_8c052778363d80 2
+whistle.mock-plugin/ui/src/styles/workbench.css
+  s_731c07687bb32e::t_c60bd49e8ce44f 12-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "22a29a17bb90f209dd41a1aa23d097ee712830b1",
+  "prompts": {},
+  "sessions": {
+    "s_731c07687bb32e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11a39-933d-7e33-a6dc-1a8c2355d8ca",
+        "model": "unknown"
+      },
+      "human_author": "xw22895 <xw22895@ly.com>"
+    }
+  }
+}
