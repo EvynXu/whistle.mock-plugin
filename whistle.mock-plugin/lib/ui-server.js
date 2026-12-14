@@ -31,6 +31,12 @@ app.use(function(req, res, next) {
 const { isLocalReplayRequest, launchReplay, replayStatus, replaySupplement, replayControl } = require('./replay-launch');
 const { replayCache, serveReplayCacheRules } = require('./replay-cache');
 const { MAX_FILE_BYTES } = require('./replay-session');
+const { listVersions, installVersion } = require('./plugin-versions');
+app.get('/cgi-bin/plugin-versions', listVersions);
+app.post('/cgi-bin/plugin-versions', (req, res, next) => {
+  if (!isLocalReplayRequest(req)) return res.status(403).json({ message: '请在运行 Whistle 的电脑上通过 localhost 或 127.0.0.1 打开插件后更新。' });
+  next();
+}, express.json({ limit: '2kb' }), installVersion);
 app.get('/cgi-bin/replay-session/cache-rules', serveReplayCacheRules);
 app.post('/cgi-bin/replay-session/cache', (req, res, next) => {
   if (!isLocalReplayRequest(req)) return res.sendStatus(403);
@@ -129,5 +135,6 @@ app.get('*', (req, res) => {
 // 导出启动UI服务器的函数
 module.exports = function startUIServer(server, options) {
   app.set('replayCacheUpdateRules', options?.updateRules);
+  app.set('pluginInstallOptions', options);
   server.on('request', app);
 };

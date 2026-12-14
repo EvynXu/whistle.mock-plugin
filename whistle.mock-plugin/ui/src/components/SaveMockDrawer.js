@@ -21,6 +21,7 @@ export default function SaveMockDrawer({
     [error, setError] = useState(''),
     [retry, setRetry] = useState(0);
   const featureId = Form.useWatch('featureId', form);
+  const groups = [...new Set(interfaces.map(item => item.group).filter(Boolean))].sort();
   useEffect(() => {
     if (!open) return;
     let live = true;
@@ -56,7 +57,6 @@ export default function SaveMockDrawer({
   useEffect(() => {
     if (!open || !featureId) return;
     let live = true;
-    setInterfaces([]);
     form.setFieldValue('interfaceId', undefined);
     axios.get('/cgi-bin/interfaces', {
       params: {
@@ -67,7 +67,7 @@ export default function SaveMockDrawer({
     }) => {
       if (!live) return;
       if (data.code !== 0) throw new Error(data.message);
-      setInterfaces((data.data || []).filter(item => item.proxyType === 'response' || !item.proxyType));
+      setInterfaces(data.data || []);
     }).catch(e => {
       if (live) message.error(e.message || '读取接口失败');
     });
@@ -128,6 +128,7 @@ export default function SaveMockDrawer({
         } = await axios.post('/cgi-bin/interfaces', {
           name: values.name,
           featureId: values.featureId,
+          group: values.group || '',
           urlPattern: values.urlPattern,
           httpMethod: response.request?.method || 'GET',
           proxyType: 'response',
@@ -161,14 +162,26 @@ export default function SaveMockDrawer({
       <Form.Item name="featureId" label="功能模块" rules={[{
         required: true,
         message: '请选择功能模块'
-      }]}><Select options={features.map(item => ({
+      }]}><Select onChange={() => {
+        form.setFieldValue('group', undefined);
+        setInterfaces([]);
+      }} options={features.map(item => ({
           value: item.id,
           label: item.name
         }))} /></Form.Item>
+      {mode === 'new' && <Form.Item
+        name="group"
+        label="分组"
+        getValueProps={group => ({ value: group ? [group] : [] })}
+        getValueFromEvent={values => values[values.length - 1] || ''}
+      ><Select mode="tags" allowClear placeholder="选择分组或输入新分组后按回车" options={groups.map(group => ({
+          value: group,
+          label: group
+        }))} /></Form.Item>}
       {mode === 'append' ? <Form.Item name="interfaceId" label="接口" rules={[{
         required: true,
         message: '请选择接口'
-      }]}><Select options={interfaces.map(item => ({
+      }]}><Select options={interfaces.filter(item => !item.proxyType || item.proxyType === 'response').map(item => ({
           value: item.id,
           label: item.name
         }))} /></Form.Item> : <Form.Item name="urlPattern" label="URL 匹配路径" rules={[{
